@@ -1,5 +1,3 @@
-# Test Case: Buy T-shirt
-
 ### Preconditions
 - Access to the Sauce Labs Sample Application.
 - User is logged in with one of the accepted usernames:
